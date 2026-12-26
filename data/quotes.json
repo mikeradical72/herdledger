@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T02:40:19Z",
+ "generated": "2026-12-26T02:28:12Z",
  "source": "Yahoo Finance (delayed / end-of-day)",
  "disclaimer": "End-of-day or delayed prices. Not real-time. Not for trading decisions.",
  "roots": {
@@ -1076,7 +1076,7 @@
    "continuous": {
     "symbol": "LE=F",
     "label": "Live Cattle Futures,Feb-2027",
-    "close": 226.725,
+    "close": 222.575,
     "date": "2026-12-24"
    },
    "front": "LEZ26"
@@ -2154,7 +2154,7 @@
    "continuous": {
     "symbol": "GF=F",
     "label": "Feeder Cattle Futures,Mar-2027",
-    "close": 325.0,
+    "close": 329.325,
     "date": "2026-12-24"
    },
    "front": "GFF27"
